@@ -48,7 +48,21 @@ The window uses Microsoft Edge WebView2, which is part of Windows 11. If it is m
 
 ### Ubuntu
 
-Not sure which file? `dpkg --print-architecture` prints `amd64` or `arm64`.
+For Ubuntu 22.04 and newer; 26.04 is not tested yet. Run these commands once; new versions then come with your normal Ubuntu updates:
+
+```bash
+sudo wget -O /etc/apt/sources.list.d/usb-relay-tester.sources https://breaking-bash.github.io/usb-relay-tester/usb-relay-tester.sources
+```
+
+```bash
+sudo apt update
+```
+
+```bash
+sudo apt install usb-relay-tester
+```
+
+Or install a downloaded file, without automatic updates. Not sure which file? `dpkg --print-architecture` prints `amd64` or `arm64`.
 
 Open a terminal in the download folder and run the line for your file:
 
@@ -105,7 +119,13 @@ If you have such a board, please [tell me how it works](../../issues). Include t
 Windows: **Settings > Apps > Installed apps > USB relay tester > Uninstall**. Ubuntu:
 
 ```bash
-sudo dpkg -r usb-relay-tester
+sudo apt remove usb-relay-tester
+```
+
+If you added the package source, remove it too:
+
+```bash
+sudo rm -f /etc/apt/sources.list.d/usb-relay-tester.sources
 ```
 
 Your relay names and settings stay in `%APPDATA%\UsbRelayTester` on Windows and `~/.config/relayctl` on Ubuntu.
