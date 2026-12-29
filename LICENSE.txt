@@ -1,0 +1,19 @@
+USB relay tester
+Copyright (c) 2026 nsivasamy <spikynavin@gmail.com>. All rights reserved.
+
+You may install and use this software free of charge, for private use and at
+work, on as many computers as you like.
+
+Without written permission from the copyright holder you may not:
+- sell, rent or publish it, or pass on copies of it,
+- change it, or make other software from it,
+- remove this notice.
+
+These limits do not apply where the law gives you the right anyway. They also
+do not apply to the font and the libraries inside this software. Those belong
+to their authors and have their own licences.
+
+This software is provided "as is", without warranty of any kind. As far as the
+law allows, the copyright holder is not liable for any damage from using it.
+After a crash or a power cut a relay can stay on. Do not use this software
+where a relay in the wrong position could hurt someone or cause damage.
