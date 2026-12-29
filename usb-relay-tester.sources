@@ -1,0 +1,14 @@
+Types: deb
+URIs: https://breaking-bash.github.io/usb-relay-tester
+Suites: stable
+Components: main
+Signed-By:
+ -----BEGIN PGP PUBLIC KEY BLOCK-----
+ .
+ mDMEazPx3RYJKwYBBAHaRw8BAQdAevQa5zSOcyGCSPPOQOm5YJ+RJJJBbLziHHhr
+ LZynwXu0IG5zaXZhc2FteSA8c3Bpa3luYXZpbkBnbWFpbC5jb20+iJAEExYKADgW
+ IQRftz+wObCI3Z9KmY9opQWlHYzrCgUCazPx3QIbAwULCQgHAgYVCgkICwIEFgID
+ AQIeAQIXgAAKCRBopQWlHYzrCieZAPwIDpHmFp+McVD5/hR37qInMTszh3Nibn1n
+ NBpXDuTNogEA4AkjK8qE5W1Y0UXT+MbyFCDOQ88rBCXEnh+8ePA4OAA=
+ =L9Qo
+ -----END PGP PUBLIC KEY BLOCK-----

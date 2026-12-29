@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>USB relay tester for Ubuntu</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 20px;color-scheme:light dark}pre{padding:14px;border:1px solid #8886;border-radius:8px;overflow:auto}</style>
+<h1>USB relay tester for Ubuntu</h1>
+<p>Run these commands once. New versions then come with your normal Ubuntu updates.</p>
+<pre>sudo wget -O /etc/apt/sources.list.d/usb-relay-tester.sources https://breaking-bash.github.io/usb-relay-tester/usb-relay-tester.sources
+sudo apt update
+sudo apt install usb-relay-tester</pre>
+<p>For 64-bit PCs and 64-bit Raspberry Pi with Ubuntu 22.04 or newer. Tested on 22.04 and 24.04; 26.04 is not tested yet.</p>
+<p>To remove the app and this source:</p>
+<pre>sudo apt remove usb-relay-tester
+sudo rm /etc/apt/sources.list.d/usb-relay-tester.sources</pre>
+<p>Key fingerprint: <code>5FB73FB039B088DD9F4A998F68A505A51D8CEB0A</code></p>
+<p><a href="https://github.com/breaking-bash/usb-relay-tester">About the app</a></p></html>

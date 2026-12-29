@@ -1,0 +1,15 @@
+Package: usb-relay-tester
+Version: 0.4.3
+Architecture: arm64
+Maintainer: nsivasamy <spikynavin@gmail.com>
+Installed-Size: 2888
+Section: utils
+Priority: optional
+Recommends: xwayland | xserver-xorg
+Description: Window and command line for USBRelay boards
+ Switches USB relay boards named USBRelay1 to USBRelay8, with timers, names
+ and a switching test. Start "USB relay tester" from the menu, or use relayctl.
+Filename: pool/usb-relay-tester_0.4.3_arm64.deb
+Size: 1023412
+SHA256: 27da75dfbc197409b24f44f469c3a9d0cd08c3633188491537c9363af4c4d408
+

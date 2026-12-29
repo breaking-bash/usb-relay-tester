@@ -1,0 +1,22 @@
+Origin: USB relay tester
+Label: USB relay tester
+Suite: stable
+Codename: stable
+Date: Tue, 29 Dec 2026 17:49:52 +0000
+Architectures: amd64 arm64 armhf i386
+Components: main
+Description: USB relay tester for Ubuntu
+Acquire-By-Hash: yes
+SHA256:
+ 53fba7b65880f929e15e650f981ba68f433e706f74b607e49115a18ee2d65774 546 main/binary-amd64/Packages
+ ab6bdcefe375f53d46d334a5d49f7347e448f2e5aaec236815678a83189c0ee0 389 main/binary-amd64/Packages.gz
+ ee5650fd88612fdbdc1aa4689b326aab3895616d5a22bfefd9eb8a48efbc51ad 464 main/binary-amd64/Packages.xz
+ 408a10605c92d5cb17db5c1d3f371cd85176d0fab87d15b347a481837c259365 546 main/binary-arm64/Packages
+ ffb17f85135099ff72e7d55b1541c9679bc5ef6502afd9327d2b4ee29f1d1505 389 main/binary-arm64/Packages.gz
+ 40b5421404bbe6ce953325bd4e04eb778bc91f927b908af7500779adaeb950f5 464 main/binary-arm64/Packages.xz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-armhf/Packages
+ 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64 20 main/binary-armhf/Packages.gz
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275 32 main/binary-armhf/Packages.xz
+ e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/binary-i386/Packages
+ 9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64 20 main/binary-i386/Packages.gz
+ 0040f94d11d0039505328a90b2ff48968db873e9e7967307631bf40ef5679275 32 main/binary-i386/Packages.xz
